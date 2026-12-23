@@ -15,11 +15,12 @@
 
 <body>
     <header>
-        <h1>Estoque da MaoMao</h1>
+        <h1 id="cabecalho">Estoque da MaoMao</h1>
 
-        <h2>Um catálogo de venenos, remédios e cosméticos guardados na farmácia do palácio imperial.</h2>
+        <p class="subcabecalho">Um catálogo de venenos, remédios e cosméticos <br>
+       guardados na botica do palácio imperial</p>
 
-        <nav>
+        <nav id="menu">
             <a href="#venenos">Venenos</a>
             <a href="#remedios">Remédios</a>
             <a href="#cosmeticos">Cosméticos</a>
@@ -30,215 +31,222 @@
         <section id="venenos">
             <h2>Venenos</h2>
             <p>Tudo o que Maomao conhece, testa e cataloga com muita curiosidade.</p>
-            <table>
-                <caption>Venenos catalogados</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Nome</th>
-                        <th scope="col">Efeitos no corpo</th>
-                        <th scope="col">Nível de perigo</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <th scope="rowgroup" colspan="3">Origem vegetal</th>
-                    </tr>
-                    <tr>
-                        <td>Papoula (ópio)</td>
-                        <td>Dependência química, alucinações, sonolência e respiração lenta</td>
-                        <td>Alto</td>
-                    </tr>
-                    <tr>
-                        <td>Acônito</td>
-                        <td>Formigamento, paralisia e falha no ritmo do coração</td>
-                        <td>Alto</td>
-                    </tr>
-                    <tr>
-                        <td>Dedaleira</td>
-                        <td>Náuseas, visão alterada e batimentos irregulares</td>
-                        <td>Alto</td>
-                    </tr>
-                    <tr>
-                        <td>Cogumelos venenosos</td>
-                        <td>Vômitos, dor de barriga e dano no fígado</td>
-                        <td>Alto</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="rowgroup" colspan="3">Origem mineral</th>
-                    </tr>
-                    <tr>
-                        <td>Chumbo (pó branco do rosto)</td>
-                        <td>Cansaço, dores, anemia e danos graves em gestantes e bebês</td>
-                        <td>Médio</td>
-                    </tr>
-                    <tr>
-                        <td>Arsênico</td>
-                        <td>Vômitos, diarreia, dores fortes e fraqueza</td>
-                        <td>Alto</td>
-                    </tr>
-                    <tr>
-                        <td>Mercúrio (cinábrio)</td>
-                        <td>Tremores, dano nos rins e no sistema nervoso</td>
-                        <td>Alto</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="rowgroup" colspan="3">Origem animal</th>
-                    </tr>
-                    <tr>
-                        <td>Baiacu</td>
-                        <td>Dormência, paralisia dos músculos e parada respiratória</td>
-                        <td>Alto</td>
-                    </tr>
-                    <tr>
-                        <td>Cantárida (besouro seco)</td>
-                        <td>Queima a pele e a boca, causa bolhas, dor ao urinar e dano nos rins</td>
-                        <td>Alto</td>
-                    </tr>
-                    <tr>
-                        <td>Veneno de sapo</td>
-                        <td>Afeta o coração, com batimentos irregulares e tontura</td>
-                        <td>Alto</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="tabelas">
+                <table>
+                    <caption>Venenos catalogados</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Nome</th>
+                            <th scope="col">Efeitos no corpo</th>
+                            <th scope="col">Nível de perigo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="rowgroup" colspan="3" class="origem">Origem vegetal</th>
+                        </tr>
+                        <tr>
+                            <td>Papoula (ópio)</td>
+                            <td>Dependência química, alucinações, sonolência e respiração lenta</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <td>Acônito</td>
+                            <td>Formigamento, paralisia e falha no ritmo do coração</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <td>Dedaleira</td>
+                            <td>Náuseas, visão alterada e batimentos irregulares</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <td>Cogumelos venenosos</td>
+                            <td>Vômitos, dor de barriga e dano no fígado</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <th scope="rowgroup" colspan="3" class="origem">Origem mineral</th>
+                        </tr>
+                        <tr>
+                            <td>Chumbo (pó branco do rosto)</td>
+                            <td>Cansaço, dores, anemia e danos graves em gestantes e bebês</td>
+                            <td>Médio</td>
+                        </tr>
+                        <tr>
+                            <td>Arsênico</td>
+                            <td>Vômitos, diarreia, dores fortes e fraqueza</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <td>Mercúrio (cinábrio)</td>
+                            <td>Tremores, dano nos rins e no sistema nervoso</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <th scope="rowgroup" colspan="3" class="origem">Origem animal</th>
+                        </tr>
+                        <tr>
+                            <td>Baiacu</td>
+                            <td>Dormência, paralisia dos músculos e parada respiratória</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <td>Cantárida (besouro seco)</td>
+                            <td>Queima a pele e a boca, causa bolhas, dor ao urinar e dano nos rins</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <td>Veneno de sapo</td>
+                            <td>Afeta o coração, com batimentos irregulares e tontura</td>
+                            <td>Alto</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
+
+        <div id="parallax1">
+
+        </div>
+
+    
 
         <section id="remedios">
             <h2>Antídotos, remédios e pomadas</h2>
             <p>Para cada veneno, uma resposta. Para cada machucado, uma pomada.</p>
-            <table>
-                <caption>Antídotos, remédios e pomadas</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Nome</th>
-                        <th scope="col">Trata o quê</th>
-                        <th scope="col">Ingredientes</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <th scope="rowgroup" colspan="3">Antídotos</th>
-                    </tr>
-                    <tr>
-                        <td>Carvão ativado</td>
-                        <td>Ajuda a absorver toxinas após ingestão</td>
-                        <td>Carvão vegetal moído</td>
-                    </tr>
-                    <tr>
-                        <td>Decocção de alcaçuz</td>
-                        <td>Usado na medicina chinesa para suavizar toxicidade</td>
-                        <td>Raiz de alcaçuz, água</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="rowgroup" colspan="3">Remédios</th>
-                    </tr>
-                    <tr>
-                        <td>Chá de gengibre</td>
-                        <td>Náuseas e enjoo</td>
-                        <td>Gengibre, água, mel</td>
-                    </tr>
-                    <tr>
-                        <td>Tônico de ginseng</td>
-                        <td>Cansaço e fraqueza</td>
-                        <td>Raiz de ginseng, água</td>
-                    </tr>
-                    <tr>
-                        <td>Chá de salgueiro</td>
-                        <td>Dor e febre</td>
-                        <td>Casca de salgueiro, água</td>
-                    </tr>
-                    <tr>
-                        <td>Xarope de mel</td>
-                        <td>Tosse e garganta irritada</td>
-                        <td>Mel, gengibre</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="rowgroup" colspan="3">Pomadas e cicatrizantes</th>
-                    </tr>
-                    <tr>
-                        <td>Pomada de aloe vera</td>
-                        <td>Queimaduras leves e pele irritada</td>
-                        <td>Gel de aloe, cera de abelha</td>
-                    </tr>
-                    <tr>
-                        <td>Bálsamo de centelha</td>
-                        <td>Cicatrizes e feridas em fechamento</td>
-                        <td>Centella asiática, óleo, cera de abelha</td>
-                    </tr>
-                    <tr>
-                        <td>Pomada de calêndula</td>
-                        <td>Cortes e arranhões</td>
-                        <td>Flores de calêndula, óleo, cera de abelha</td>
-                    </tr>
-                    <tr>
-                        <td>Pomada de mel</td>
-                        <td>Feridas pequenas e bolhas</td>
-                        <td>Mel, cera de abelha</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="tabelas">
+                <table>
+                    <caption>Antídotos, remédios e pomadas</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Nome</th>
+                            <th scope="col">Trata o quê</th>
+                            <th scope="col">Ingredientes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="rowgroup" colspan="3" class="origem">Antídotos</th>
+                        </tr>
+                        <tr>
+                            <td>Carvão ativado</td>
+                            <td>Ajuda a absorver toxinas após ingestão</td>
+                            <td>Carvão vegetal moído</td>
+                        </tr>
+                        <tr>
+                            <td>Decocção de alcaçuz</td>
+                            <td>Usado na medicina chinesa para suavizar toxicidade</td>
+                            <td>Raiz de alcaçuz, água</td>
+                        </tr>
+                        <tr>
+                            <th scope="rowgroup" colspan="3" class="origem">Remédios</th>
+                        </tr>
+                        <tr>
+                            <td>Chá de gengibre</td>
+                            <td>Náuseas e enjoo</td>
+                            <td>Gengibre, água, mel</td>
+                        </tr>
+                        <tr>
+                            <td>Tônico de ginseng</td>
+                            <td>Cansaço e fraqueza</td>
+                            <td>Raiz de ginseng, água</td>
+                        </tr>
+                        <tr>
+                            <td>Chá de salgueiro</td>
+                            <td>Dor e febre</td>
+                            <td>Casca de salgueiro, água</td>
+                        </tr>
+                        <tr>
+                            <td>Xarope de mel</td>
+                            <td>Tosse e garganta irritada</td>
+                            <td>Mel, gengibre</td>
+                        </tr>
+                        <tr>
+                            <th scope="rowgroup" colspan="3" class="origem">Pomadas e cicatrizantes</th>
+                        </tr>
+                        <tr>
+                            <td>Pomada de aloe vera</td>
+                            <td>Queimaduras leves e pele irritada</td>
+                            <td>Gel de aloe vera, cera de abelha</td>
+                        </tr>
+                        <tr>
+                            <td>Bálsamo de centelha</td>
+                            <td>Cicatrizes e feridas em fechamento</td>
+                            <td>Centella asiática, óleo, cera de abelha</td>
+                        </tr>
+                        <tr>
+                            <td>Pomada de calêndula</td>
+                            <td>Cortes e arranhões</td>
+                            <td>Flores de calêndula, óleo, cera de abelha</td>
+                        </tr>
+                        <tr>
+                            <td>Pomada de mel</td>
+                            <td>Feridas pequenas e bolhas</td>
+                            <td>Mel, cera de abelha</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
+
+         <div id="parallax2">
+
+        </div>
+
 
         <section id="cosmeticos">
             <h2>Cosméticos</h2>
             <p>Beleza feita à mão, para as damas do palácio.</p>
-            <table>
-                <caption>Cosméticos feitos pela Maomao</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Tipo</th>
-                        <th scope="col">Nome</th>
-                        <th scope="col">Para que serve</th>
-                        <th scope="col">Ingredientes</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <th scope="row" rowspan="3">Rosto</th>
-                        <td>Pó de arroz</td>
-                        <td>Clarear e matificar a pele</td>
-                        <td>Arroz moído</td>
-                    </tr>
-                    <tr>
-                        <td>Blush de cártamo</td>
-                        <td>Dar cor às bochechas</td>
-                        <td>Flor de cártamo, cera</td>
-                    </tr>
-                    <tr>
-                        <td>Pó branco antigo</td>
-                        <td>Deixar a pele muito branca (tóxico)</td>
-                        <td>Chumbo</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="row">Unhas</th>
-                        <td>Tinta de balsamina</td>
-                        <td>Tingir as unhas de vermelho</td>
-                        <td>Pétalas de balsamina, alúmen</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="row">Lábios</th>
-                        <td>Batom de cártamo</td>
-                        <td>Colorir os lábios</td>
-                        <td>Cártamo, cera de abelha, óleo</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="row">Cabelo</th>
-                        <td>Óleo de camélia</td>
-                        <td>Dar brilho e alisar</td>
-                        <td>Óleo de semente de camélia</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="tabelas">
+                <table>
+                    <caption>Cosméticos feitos pela Maomao</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Tipo</th>
+                            <th scope="col">Nome</th>
+                            <th scope="col">Para que serve</th>
+                            <th scope="col">Ingredientes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" rowspan="3" class="origem">Rosto</th>
+                            <td>Pó de arroz</td>
+                            <td>Clarear e matificar a pele</td>
+                            <td>Arroz moído</td>
+                        </tr>
+                        <tr>
+                            <td>Blush de cártamo</td>
+                            <td>Dar cor às bochechas</td>
+                            <td>Flor de cártamo, cera</td>
+                        </tr>
+                        <tr>
+                            <td>Pó branco antigo</td>
+                            <td>Deixar a pele muito branca (tóxico)</td>
+                            <td>Chumbo</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="origem">Unhas</th>
+                            <td>Tinta de balsamina</td>
+                            <td>Tingir as unhas de vermelho</td>
+                            <td>Pétalas de balsamina, alúmen</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="origem">Lábios</th>
+                            <td>Batom de cártamo</td>
+                            <td>Colorir os lábios</td>
+                            <td>Cártamo, cera de abelha, óleo</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="origem">Cabelo</th>
+                            <td>Óleo de camélia</td>
+                            <td>Dar brilho e alisar</td>
+                            <td>Óleo de semente de camélia</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
     </main>
 
