@@ -4,6 +4,8 @@
     --dourado: #e3c16f;
     --pergaminho: #f4ead3;
     --marrom: #2b2118;
+    --perigo-alto: #a63d40;
+--perigo-medio: var(--dourado);
 
     --fonte-titulo: "Noto Serif", Georgia, serif;
     --fonte-texto: "Source Sans 3", Arial, sans-serif;
@@ -89,6 +91,18 @@ th{
     overflow-x: auto;
 }
 
+.alto {
+    background-color: var(--perigo-alto);
+    color: var(--pergaminho);
+    font-weight: 600;
+}
+
+.medio {
+    background-color: var(--perigo-medio);
+    color: var(--marrom);
+    font-weight: 600;
+}
+
 
 caption{
     text-align: left; 
@@ -108,7 +122,7 @@ caption{
 }
 
 #parallax1 {
-    background-image: url(img/parallax1.jpg);
+    background-image: url(img/parallax1.png);
 }
 
 #parallax2 {
